@@ -24,10 +24,26 @@ public class DeveloperTest {
     public void getName_returns_correct_name() {
         // TODO: Replace Chris G. with your name as shown on
         // <https://bit.ly/cs156-f25-teams>
-        assertEquals("Chris G.", Developer.getName());
+        assertEquals("JOSHUA CHACKO", Developer.getName());
     }
 
     // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
     // 100% mutation coverage (all mutants timed out or killed)
 
+    @Test
+    public void getGithubId_returns_correct_id() {
+        assertEquals("joshua-dev-codes", Developer.getGithubId());
+    }
+
+    @Test
+    public void getTeam_returns_correct_team() {
+        Team testTeam = new Team("f25-12");
+        testTeam.addMember("JOSHUA CHACKO");
+        testTeam.addMember("ALVIN KEN");
+        testTeam.addMember("HAUKE SEBASTIAN");
+        testTeam.addMember("JAYDEN JUN KHAI");
+        testTeam.addMember("BEN");
+        testTeam.addMember("TEJ SRI");
+        assertEquals(testTeam, Developer.getTeam());
+    }
 }
